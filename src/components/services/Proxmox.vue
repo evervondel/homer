@@ -76,16 +76,12 @@
 
 <script>
 import service from "@/mixins/service.js";
-import Generic from "./Generic.vue";
 
 export default {
   name: "Proxmox",
   mixins: [service],
   props: {
     item: Object,
-  },
-  components: {
-    Generic,
   },
   data: () => ({
     vms: {
@@ -172,9 +168,6 @@ export default {
 </script>
 
 <style scoped lang="scss">
-.is-number {
-  font-family: "Lato";
-}
 .healthy {
   color: green;
 }

@@ -23,8 +23,6 @@
 </template>
 
 <script>
-import Generic from "./Generic.vue";
-
 // Units to add to download and upload rates.
 const units = ["B", "kiB", "MiB", "GiB"];
 
@@ -47,9 +45,8 @@ const displayRate = (rate) => {
 };
 
 export default {
-  name: "rTorrent",
+  name: "RTorrent",
   props: { item: Object },
-  components: { Generic },
   // Properties for download, upload, torrent count and errors.
   data: () => ({ dl: null, ul: null, count: null, error: null }),
   // Computed properties for the rate labels.
